@@ -56,6 +56,7 @@ Create appropriate DAX measures or calculated columns wherever required for the 
 
 
 **Output**
+<img width="947" height="532" alt="image" src="https://github.com/user-attachments/assets/fd4ec366-1f62-422d-a0db-6ff1c468cdca" />
 
 **Result**
 Thus, the healthcare patient tracking data was successfully analyzed using Power BI, and an interactive dashboard was developed to identify important patient patterns, cases requiring attention, and operational insights for healthcare management.
